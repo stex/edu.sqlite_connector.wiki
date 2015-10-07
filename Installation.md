@@ -1,5 +1,3 @@
-# Installation
-
 Damit der Connector funktioniert, müssen noch einige Dinge auf ihrem Computer installiert werden.
 Dies geschieht größtenteils automatisch, ist jedoch nicht aus Kommodo oder NotePad++ heraus möglich.
 Daher wird im folgenden Schrittweise erklärt, was Sie unter verschiedenen Betriebssystemen tun müssen:
